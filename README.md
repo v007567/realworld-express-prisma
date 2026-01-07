@@ -20,6 +20,8 @@ For unit testing it uses the [Jest](https://jestjs.io/) framework since it is wh
 
 # Getting started
 
+<!-- Dummy test comment for PR verification -->
+
 To run this project you should have _node/npm_ installed.
 
 Run `npm install` to install the dependencies.
